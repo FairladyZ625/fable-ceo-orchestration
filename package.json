@@ -1,0 +1,38 @@
+{
+  "name": "fable-ceo-orchestration",
+  "version": "1.0.0",
+  "description": "Let Fable be CEO: a Claude Code skill for orchestrating long-horizon agent work with CEO/Commander/Worker three-layer structure.",
+  "type": "module",
+  "keywords": [
+    "agent",
+    "orchestration",
+    "fable",
+    "codex",
+    "claude-code",
+    "ceo",
+    "multi-agent",
+    "skill",
+    "ai-engineering",
+    "workflow"
+  ],
+  "homepage": "https://github.com/FairladyZ625/fable-ceo-orchestration#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FairladyZ625/fable-ceo-orchestration.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FairladyZ625/fable-ceo-orchestration/issues"
+  },
+  "scripts": {
+    "postinstall": "node postinstall.mjs"
+  },
+  "files": [
+    "README.md",
+    "SKILL.md",
+    "LICENSE",
+    "postinstall.mjs",
+    "references/",
+    "scripts/"
+  ],
+  "license": "MIT"
+}
